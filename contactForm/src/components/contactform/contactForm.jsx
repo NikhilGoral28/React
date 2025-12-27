@@ -3,7 +3,7 @@ import styles from './contact.module.css'
 
 const contactForm = () => {
   return (
-    <section className= {`styles.container`}>
+    <section className= {`${styles.container}`}>
         <div className={styles.contact_form}>
             <Button/>
         </div>
